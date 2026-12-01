@@ -1,9 +1,9 @@
 # My First Web Server: SSH & NGINX
 
-**Student:** Aisha Orozbekova
-**Group:** SCA-25C
-**Course:** Operating System and Environment
-**Platform:** Ubuntu 26.04.1 LTS in Oracle VirtualBox
+- **Student:** Aisha Orozbekova
+- **Group:** SCA-25C
+- **Course:** Operating System and Environment
+- **Platform:** Ubuntu 26.04.1 LTS in Oracle VirtualBox
 
 ---
 
